@@ -1,0 +1,27 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.log
+coverage
+playwright-report
+test-results
+
+# Local debug scripts
+debug-*.mjs
+
+# tsc build cache
+*.tsbuildinfo
+
+# Shadow JS emitted next to TS sources (tsc must run with --noEmit)
+src/**/*.js
+test/**/*.js
+vite.config.js
+vitest.config.js

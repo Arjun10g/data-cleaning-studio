@@ -1,0 +1,11 @@
+id,name,age,income,city
+1,Alice,30,50000,NYC
+2,Bob,,60000,
+3,Carol,25,,LA
+4,Dan,,,Chicago
+5,Eve,40,80000,NYC
+6,,35,55000,
+7,Grace,28,45000,Boston
+8,Hank,,,
+9,Iris,50,90000,LA
+10,Jack,22,30000,NYC
